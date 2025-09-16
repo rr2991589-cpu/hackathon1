@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    /* background-color: rgb(122, 202, 122); */
+    background: linear-gradient(to left, #76e276, #0f780f);
+
+}
+.h{
+    display: flex;
+}
+.lo{
+    height: 100px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.lt{
+    margin-top: 48px;
+    font-size: 30px;
+    font-weight: 550;
+    margin-left: 20px;
+}
+.l{
+    display: flex;
+    gap: 180px;
+    margin-left: 400px;
+    margin-top: 48px;
+}
+.l a{
+    text-decoration: none;
+    font-size: 20px;
+    background-color:rgb(232, 84, 31);
+    border-radius: 15px;
+    padding: 20px;
+    color: black;
+    border: 1px solid black ;
+    margin-left: 550px;
+}
+.l li{
+    list-style: none;
+}
+.d{
+    text-align: center;
+    margin-top: 2px;
+    line-height: 40px;
+}
+.fo{
+    background-color:rgb(224, 155, 155);
+    border-radius: 20px;
+    box-shadow: 10px 10px 35px black;
+    width: 520px;
+    height: 520px;
+    padding: 20px;
+    margin-left: 500px;
+    margin-top: 8px;
+}
+.fo input{
+    line-height: 70px;
+    width: 450px;
+    height: 50px;
+}
+.fo label{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.fo input::placeholder{
+    margin-left: 30px;
+}
+.fo a{
+    text-decoration: none;
+    color: black;
+}

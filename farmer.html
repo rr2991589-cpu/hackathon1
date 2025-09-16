@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Page</title>
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="farmer.css">
+</head>
+<body>
+    <div class="h">
+        <img src="logo.png" alt="Logo" class="lo">
+        <p class="lt">Trichy Fresh Connect</p>
+        <ul class="l">
+            <li><a href="login.html" >Login</a></li>
+        </ul>
+    </div>
+    <div class="fp">
+    <div class="d" id="d">
+        <h1 style="font-size: 40px;">Data</h1>
+        <p style="font-size: 20px;">Enter the Stock of Product's</p>
+    </div>
+    <div class="fo">
+        <label for="product-name">Product-Name</label><br><br>
+        <input type="text" name="product-name" id="itemInput" placeholder="Product-Name" required><br><br>
+        <label for="qu">Quantity</label><br><br>
+        <input type="number" name="qu" id="itemInput" min="2" max="200" placeholder="Enter 'KG' of Product" required><br><br>
+        <label for="loc">Location</label><br><br>
+        <input type="text" placeholder="Enter Location" name="loc" id="itemInput" required><br><br>
+        <label for="inf">Contact No</label><br><br>
+        <input type="text" max="10" placeholder="Enter Phone No" id="itemInput" required><br><br>
+        <a onclick="alert('Your Data is Uploded')" type="submit" style="background-color: rgb(231, 97, 48); padding: 10px;height: 43px;width: 150px;font-size: 20px;text-align: center;margin-left: 190px;border-radius: 15px;border: 1px whitesmoke solid;margin-top: 20px;" href="">Submit</></a>
+    </div>
+    </div>
+</body>
+</html>
